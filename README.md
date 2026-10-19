@@ -19,28 +19,29 @@ I'm open to **junior / associate software engineering opportunities**, including
 | Engineering | Git, GitHub Actions, Docker, Docker Compose, Playwright |
 | Delivery | Vercel, Netlify, Render |
 
-## Featured projects
+## Sistemas em Operações Reais (Sua Empresa/ Freelancer)
 
-### 🎫 [DeskFlow — Full-Stack Help Desk](https://github.com/Santoszoi/deskflow-help-desk)
+### [Marcos Solutions — Landing Pages & Sites Institucionais](https://marcossolutions.com.br)
 
-A ticket-management application designed around a real support workflow.
+**OWN BUSINESS WEBSITE · LIVE**
 
-**Next.js · React · TypeScript · Node.js · Express · MySQL · Docker**
+My own business website presents web-development services and provides a contact flow for project enquiries.
 
-- Ticket queue, priorities, assignments, comments and activity history.
-- JWT-based API authorization and role-aware access.
-- MySQL persistence for hosted environments and SQLite for local development.
-- Docker Compose environment.
-- Automated API, persistence and browser checks with GitHub Actions and Playwright.
-- Architecture, setup, deployment and validation documentation.
+- Responsive pages, service descriptions and a WhatsApp enquiry flow.
+- Technical SEO foundations, including page metadata, canonical URL and structured organization data.
+- Remote service availability across Brazil.
 
-**[Screenshots, video and local setup](https://github.com/Santoszoi/deskflow-help-desk#readme)**
+This is my own business presence, not a third-party client case study. Client deliveries will be listed separately when their scope, publication and permission to share are documented. No measured loading-time or commercial-results claim is made here.
 
-**[Live demo](https://deskflow-help-desk-app.netlify.app/)** · The repository also includes a walkthrough and an isolated local visitor mode.
+## Trabalhos para Clientes & Propostas de Solução
 
-### [Marcos Solutions Varejo — Point of Sale](https://github.com/Santoszoi/marcos-solutions-varejo)
+This section currently presents a functional pilot and solution proposal, not a confirmed client deployment.
 
-A retail prototype covering checkout, inventory and cash-register operations.
+### [M/S Varejo — Point of Sale](https://github.com/Santoszoi/marcos-solutions-varejo)
+
+**FUNCTIONAL PILOT · PUBLIC DEMONSTRATION**
+
+A retail prototype for checkout, inventory and cash-register workflows in a local environment.
 
 **React · TypeScript · Node.js · SQLite · Electron**
 
@@ -51,57 +52,94 @@ A retail prototype covering checkout, inventory and cash-register operations.
 
 **[Live demo](https://marcos-solutions-varejo-demo.vercel.app/)** · **[Source and walkthrough](https://github.com/Santoszoi/marcos-solutions-varejo#readme)**
 
-The demo does not charge payments or issue authorized fiscal documents.
+**Scope limits:** the public demo does not process real payments or issue authorized fiscal documents. A working pilot does not establish production use by a client.
+
+## Estudos, Laboratórios e Validação Técnica (P&D)
+
+Independent projects for exploring business workflows and validating technical decisions. These are not presented as client deployments or evidence of enterprise-scale operation.
+
+### [DeskFlow — Full-Stack Help Desk](https://github.com/Santoszoi/deskflow-help-desk)
+
+**PROJETO PRÓPRIO · DEMONSTRAÇÃO**
+
+An independent research and development project that simulates support workflows.
+
+**Next.js · React · TypeScript · Node.js · Express · MySQL · Docker**
+
+- Ticket queue, priorities, assignments, comments and activity history.
+- JWT-based API authorization and role-aware access.
+- MySQL persistence for hosted environments and SQLite for local development.
+- Docker Compose environment.
+- Automated API, persistence and browser checks with GitHub Actions and Playwright.
+- Architecture, setup, deployment and validation documentation.
+
+**[Screenshots, video and local setup](https://github.com/Santoszoi/deskflow-help-desk#readme)** · **[Live demo](https://deskflow-help-desk-app.netlify.app/)**
+
+The repository includes a walkthrough and an isolated local visitor mode. Automated checks validate covered scenarios; they do not guarantee that every failure or security risk is covered.
+
+### [Estoque em Foco — Inventory Filters](https://github.com/Santoszoi/estoque-em-foco)
+
+**PROJETO PRÓPRIO · DEMONSTRAÇÃO**
+
+A React and TypeScript study using 12 fictional products to explore replenishment decisions.
+
+- Combined search, category and stock-status filters.
+- Indicators derived from the filtered results.
+- Sorting, empty-state recovery and keyboard navigation.
+- Unit and browser tests, screenshots and a short video.
+
+No real inventory movements or backend API. Automated accessibility checks are limited to their tested rules; manual screen-reader evaluation remains pending.
+
+### [Chamado Claro — Accessible Ticket Form](https://github.com/Santoszoi/chamado-claro)
+
+**PROJETO PRÓPRIO · DEMONSTRAÇÃO**
+
+A focused form study covering validation, keyboard navigation, error focus and confirmation. See the repository for implementation details and validation limits.
 
 ### [DeskFlow Pro — React Support Dashboard](https://github.com/Santoszoi/deskflow-pro)
 
-A responsive dashboard for exploring ticket-management workflows.
+**PROJETO PRÓPRIO · DEMONSTRAÇÃO**
 
 **React · TypeScript · Vite · Tailwind CSS · Express**
 
 - Dashboard indicators, charts, ticket search and priority/status filters.
 - Create, edit and delete tickets; export filtered results as CSV.
-- Hosted front-end demo stores simulated tickets in the current browser.
-- Express API available for local development with JSON persistence.
+- Hosted demo stores simulated tickets in the current browser.
+- Express API available locally with JSON persistence.
 
 **[Live demo](https://deskflow-pro.vercel.app/)** · **[Source and setup](https://github.com/Santoszoi/deskflow-pro#readme)**
 
 ### [AssetPilot — IT Asset Inventory](https://github.com/Santoszoi/assetpilot-gestao-ativos)
 
-A local web application for tracking equipment, ownership and location.
+**PROJETO PRÓPRIO · DEMONSTRAÇÃO**
 
 **JavaScript · HTML · CSS · Node.js**
 
-- Asset registration, search, editing, activity history and CSV export.
-- Local administrator authentication and JSON file persistence.
-- No external dependencies; includes startup instructions and automated tests.
+A local application for equipment registration, search, editing, ownership, location, activity history and CSV export. Includes local administrator authentication, JSON persistence, startup instructions and automated tests.
 
 **[Source and local setup](https://github.com/Santoszoi/assetpilot-gestao-ativos#readme)**
 
-### ✅ [Task List — JavaScript Browser App](https://github.com/Santoszoi/listadetarefa2)
+### [Task List — JavaScript Browser App](https://github.com/Santoszoi/listadetarefa2)
 
-A focused vanilla JavaScript project demonstrating DOM state, browser persistence and automated browser validation.
+**PROJETO PRÓPRIO · DEMONSTRAÇÃO**
 
 **JavaScript · HTML · CSS · localStorage · Playwright**
 
-- Create, edit, complete, filter and delete tasks.
-- Persistent state with defensive storage handling.
-- Responsive interface and keyboard-friendly interactions.
-- Browser tests covering core flows, persistence and injection handling.
+Create, edit, complete, filter and delete tasks, with browser persistence and automated checks for core flows, persistence and injection handling.
 
-➡️ **[Live demo](https://listadetarefa2-9xu6ccwg2-santoszois-projects.vercel.app)** · **[Explore Task List](https://github.com/Santoszoi/listadetarefa2#readme)**
+**[Live demo](https://listadetarefa2-9xu6ccwg2-santoszois-projects.vercel.app)** · **[Source](https://github.com/Santoszoi/listadetarefa2#readme)**
 
-### 🎨 UI interaction studies
+### UI Interaction Studies — Component Laboratory
 
-Small front-end exercises focused on interaction details, responsive behavior and accessibility:
+**TECHNICAL STUDIES · DEMONSTRATIONS**
 
-- [Search UI](https://github.com/Santoszoi/barra-de-busca) ([live demo](https://barra-de-busca-6px62hd5o-santoszois-projects.vercel.app)) — search states, keyboard shortcuts and immediate feedback.
-- [Mobile Navigation UI](https://github.com/Santoszoi/navegacao) ([live demo](https://navegacao-coeyou9mc-santoszois-projects.vercel.app)) — mobile navigation states and accessible active feedback.
-- [Accessible Dialog UI](https://github.com/Santoszoi/JANELA-DE-TESTE) ([live demo](https://janela-de-teste-bub1b4sb9-santoszois-projects.vercel.app)) — focus management and confirmation patterns.
+Focused front-end exercises exploring interaction details, responsive behavior and accessibility:
 
-### 🌐 [Marcos Solutions](https://marcossolutions.com.br)
+- [Search UI](https://github.com/Santoszoi/barra-de-busca) — search states, keyboard shortcuts and feedback.
+- [Mobile Navigation UI](https://github.com/Santoszoi/navegacao) — navigation states and active feedback.
+- [Accessible Dialog UI](https://github.com/Santoszoi/JANELA-DE-TESTE) — focus management and confirmation patterns.
 
-My web-development portfolio and business presence.
+These studies explore accessibility techniques; they are not a claim of complete WCAG conformance.
 
 ## What I'm looking for
 
