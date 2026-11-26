@@ -7,7 +7,7 @@ I'm a developer based in Brasília, Brazil, focused on building practical web ap
 
 My projects cover support workflows, retail operations and IT asset inventory. In **DeskFlow**, I work across the interface, API, database, automated checks and containerized development environment.
 
-I'm open to **junior / associate software engineering opportunities**, including **remote roles in Brazil and international remote teams that hire in LATAM**.
+I'm open to **junior and mid-level Front-End React and Full-Stack JavaScript roles**, including **remote roles in Brazil and international remote teams that hire in LATAM**.
 
 ## Core stack
 
@@ -19,7 +19,7 @@ I'm open to **junior / associate software engineering opportunities**, including
 | Engineering | Git, GitHub Actions, Docker, Docker Compose, Playwright |
 | Delivery | Vercel, Netlify, Render |
 
-## Sistemas em Operações Reais (Sua Empresa/ Freelancer)
+## Professional website
 
 ### [Marcos Solutions — Landing Pages & Sites Institucionais](https://marcossolutions.com.br)
 
@@ -33,7 +33,7 @@ My own business website presents web-development services and provides a contact
 
 This is my own business presence, not a third-party client case study. Client deliveries will be listed separately when their scope, publication and permission to share are documented. No measured loading-time or commercial-results claim is made here.
 
-## Trabalhos para Clientes & Propostas de Solução
+## Retail portfolio project
 
 This section currently presents a functional pilot and solution proposal, not a confirmed client deployment.
 
@@ -54,7 +54,7 @@ A retail prototype for checkout, inventory and cash-register workflows in a loca
 
 **Scope limits:** the public demo does not process real payments or issue authorized fiscal documents. A working pilot does not establish production use by a client.
 
-## Estudos, Laboratórios e Validação Técnica (P&D)
+## Independent projects and technical studies
 
 Independent projects for exploring business workflows and validating technical decisions. These are not presented as client deployments or evidence of enterprise-scale operation.
 
@@ -145,7 +145,7 @@ These studies explore accessibility techniques; they are not a claim of complete
 
 I'm especially interested in **Front-End, React, Full-Stack JavaScript and Junior/Associate Software Engineering** roles where I can contribute to real products, strengthen my engineering fundamentals and continue growing across front-end, APIs, databases, testing and delivery.
 
-Available for **remote opportunities in Brazil** and **international remote opportunities open to professionals based in Brazil / LATAM**.
+Based in Brasília, DF, and available for local hybrid or on-site roles, **remote opportunities in Brazil** and **international remote opportunities open to professionals based in Brazil / LATAM**.
 
 ## Connect
 
