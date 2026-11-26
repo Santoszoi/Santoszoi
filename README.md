@@ -73,7 +73,7 @@ An independent research and development project that simulates support workflows
 - Automated API, persistence and browser checks with GitHub Actions and Playwright.
 - Architecture, setup, deployment and validation documentation.
 
-**[Screenshots, video and local setup](https://github.com/Santoszoi/deskflow-help-desk#readme)** · **[Live demo](https://deskflow-help-desk-app.netlify.app/)**
+**[Screenshots, video and local setup](https://github.com/Santoszoi/deskflow-help-desk#readme)**
 
 The repository includes a walkthrough and an isolated local visitor mode. Automated checks validate covered scenarios; they do not guarantee that every failure or security risk is covered.
 
@@ -127,7 +127,7 @@ A local application for equipment registration, search, editing, ownership, loca
 
 Create, edit, complete, filter and delete tasks, with browser persistence and automated checks for core flows, persistence and injection handling.
 
-**[Live demo](https://listadetarefa2-9xu6ccwg2-santoszois-projects.vercel.app)** · **[Source](https://github.com/Santoszoi/listadetarefa2#readme)**
+**[Source](https://github.com/Santoszoi/listadetarefa2#readme)**
 
 ### UI Interaction Studies — Component Laboratory
 
